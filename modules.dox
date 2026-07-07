@@ -1,0 +1,4 @@
+/**
+ * @defgroup logger_module Logging
+ * @brief The Blackbox Logger
+ */
