@@ -11,6 +11,10 @@ Features
 * Replay support for deferred transmission
 * Highly Modular & Portable
 
+## Origin
+
+This module was originally developed and tested as part of my larger `modbus-vault` project. It has been extracted into this standalone repository to provide a modular, reusable flash-logger.
+
 ## Functional Specifications & Architectural Limitations
 
 This component has been verified against 17 test cases executed via host-side QEMU emulation. It is engineered to prioritize data preservation under constraints, but operates under strict architectural assumptions.
